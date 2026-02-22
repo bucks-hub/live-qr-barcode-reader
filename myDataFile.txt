@@ -1,0 +1,4 @@
+# Add your authorized QR/barcode values below (one per line)
+# Example:
+# EMPLOYEE_ID_12345
+# https://yourcompany.com/access
